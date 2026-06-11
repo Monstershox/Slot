@@ -1,0 +1,11 @@
+# VenueRent
+
+> Daily rental platform for art palaces, concert halls and event venues across Uzbekistan. Browse halls, compare options, calculate price and book online.
+
+VenueRent connects clients with state and private art palaces and concert halls in Uzbekistan for daily rental. Pricing is in UZS, with a 30% prepayment and 70% final payment workflow. Bilingual interface (O'zbek / English).
+
+## Pages
+
+- [Home](/): Browse and filter all available venues by region, type, price and capacity.
+- [Compare](/compare): Side-by-side comparison of selected venues.
+- [Calculator](/calculator): Estimate rental cost including additional services.
